@@ -5,23 +5,27 @@
 <body>
     <div class="d-grid gap-4">
 
+        <div class="row d-flex justify-content-center" id="hero">
+            <div class="col-12 col-md-10 col-lg-8 text-center text-white" id="hero-inhoud">
+                <h1>Private dining en events op locatie</h1>
+                <p>Een culinair diner bij je thuis of compleet event op locatie, volledig verzorgd.</p>
+                <a href="#" class="btn btn-lg" id="btn-hero" onclick="triggerBtn(); return false;">VRAAG EEN PERSOONLIJK VOORSTEL AAN</a>
+            </div>
+        </div>
+
+
         <div class="row bg-white d-flex justify-content-center">
-            <div id="carouselExampleSlidesOnly" class="carousel slide col-12 d-sm-block d-md-none"
+            <div id="carouselExampleSlidesOnly" class="carousel slide col-12 d-sm-block d-md-none order-last"
                 data-bs-ride="carousel" data-bs-pause="false">
                 <div class="carousel-inner">
                     <div class="carousel-item active" data-bs-interval="4000">
                         <div class="card" id="card-mob">
-                            <img src="images-small/Home-1.jpg" alt="Privé kok Maastricht">
+                            <img src="images-small/foto-8679.jpg" alt="Gerecht van HUUG Private Dining">
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="4000">
                         <div class="card" id="card-mob">
-                            <img src="images-small/Home-2.jpg" alt="Privé chef Maastricht">
-                        </div>
-                    </div>
-                    <div class="carousel-item" data-bs-interval="4000">
-                        <div class="card" id="card-mob">
-                            <img src="images-small/Home-3.jpg" alt="Huug private dining">
+                            <img src="images-small/foto-9201.jpg" alt="Gerecht van HUUG Private Dining">
                         </div>
                     </div>
                 </div>
@@ -30,16 +34,16 @@
                 <div class="card-body">
                     <h1 class="card-text">Over HUUG
                     </h1>
-                    <p> Kent u dat, wanneer u een ruimte binnenkomt en u van de heerlijke geuren direct trek begint te
-                        krijgen? Wanneer u nieuwsgierig wordt naar wat er op tafel komt te staan? Dat spreken we van
-                        tevoren natuurlijk af als ik uw private chef mag zijn, maar dat is het gevoel dat ik voor u wil creëren.
+                    <p> Ken je dat, wanneer je een ruimte binnenkomt en je van de heerlijke geuren direct trek begint te
+                        krijgen? Wanneer je nieuwsgierig wordt naar wat er op tafel komt te staan? Dat spreken we van
+                        tevoren natuurlijk af als ik jouw private chef mag zijn, maar dat is het gevoel dat ik voor jou wil creëren.
                     </p>
                     <p> Mijn missie is om mensen te ontzorgen en te laten genieten van eerlijk en lekker eten. Ik ben
-                        Hugo van Aspert en met mijn private dining en catering bedrijf hoop ik dit voor u
-                        te mogen neerzetten. </p>
-                    <p> Heeft u een feest, zakelijke gelegenheid, belangrijke gasten over de vloer
-                        of wilt u gewoon een avondje ontzorgd worden? Zoekt u een privé kok / privé chef?
-                        Dan bent u aan het goede adres. Neem
+                        Hugo van Aspert en met mijn private dining bedrijf hoop ik bij jou een restaurantbeleving
+                        neer te zetten. </p>
+                    <p> Heb je een feest, zakelijke gelegenheid, belangrijke gasten over de vloer
+                        of wil je gewoon een avondje ontzorgd worden? Zoek je een privé kok / privé chef?
+                        Dan ben je aan het goede adres. Neem
                         <a href="#" onclick="triggerBtn()">contact</a> met me op!
                     </p>
                 </div>
@@ -49,20 +53,52 @@
                 <div class="carousel-inner">
                     <div class="carousel-item active" data-bs-interval="5000">
                         <div class="card" id="card">
-                            <img src="images-small/Home-1.jpg" alt="Private kok Maastricht">
+                            <img src="images-small/foto-8679.jpg" alt="Gerecht van HUUG Private Dining">
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="5000">
                         <div class="card" id="card">
-                            <img src="images-small/Home-2.jpg" alt="Chef Maastricht">
-                        </div>
-                    </div>
-                    <div class="carousel-item" data-bs-interval="5000">
-                        <div class="card" id="card">
-                            <img src="images-small/Home-3.jpg" alt="Private chef Maastricht">
+                            <img src="images-small/foto-9201.jpg" alt="Gerecht van HUUG Private Dining">
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+
+        <div class="row py-4 bg-transparent d-flex justify-content-center" id="diensten">
+            <div class="col-12 col-md-10 px-4 px-md-3">
+                <h2 class="text-light text-center mb-4">WAT HUUG VOOR JE DOET</h2>
+                <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="dienst-kaart h-100 d-flex flex-column text-white">
+                        <h3>Private dining</h3>
+                        <p>Een diner met meerdere gangen bij jou thuis, volledig afgestemd op jouw smaak en voorkeuren.</p>
+                        <a href="#" class="dienst-link mt-auto" onclick="openTab('nav-menu-tab', 'Cuisine-tab'); return false;">BEKIJK DE MENU'S &rarr;</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="dienst-kaart h-100 d-flex flex-column text-white">
+                        <h3>Fine bites</h3>
+                        <p>Hapjes en fingerfood voor een feest, een verjaardag of gewoon omdat het gezellig is.</p>
+                        <a href="#" class="dienst-link mt-auto" onclick="openTab('nav-menu-tab', 'Bites-tab'); return false;">BEKIJK DE BITES &rarr;</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="dienst-kaart h-100 d-flex flex-column text-white">
+                        <h3>Events</h3>
+                        <p>Van tuinfeest tot borrel voor 300 tot 400 gasten, met mooie bites en één aanspreekpunt.</p>
+                        <a href="#" class="dienst-link mt-auto" onclick="openTab('nav-events-tab'); return false;">BEKIJK DE EVENTS &rarr;</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="dienst-kaart h-100 d-flex flex-column text-white">
+                        <h3>Dranken</h3>
+                        <p>Wijn-, bier-, alcoholvrije en cocktailarrangementen, passend bij je menu.</p>
+                        <a href="#" class="dienst-link mt-auto" onclick="openTab('nav-menu-tab', 'Dranken-tab'); return false;">BEKIJK DE DRANKEN &rarr;</a>
+                    </div>
+                </div>
+                </div>
+                <p class="text-white text-center mt-4">Iets anders in gedachten? HUUG denkt graag mee over maatwerk. <a href="#" class="dienst-link" onclick="triggerBtn(); return false;">Neem contact op</a>.</p>
             </div>
         </div>
 
@@ -73,12 +109,12 @@
                     <div class="carousel-inner">
                         <div class="carousel-item active" data-bs-interval="5000">
                             <div class="card" id="card-mob">
-                                <img src="images-small/Home2-1.jpg" alt="card3">
+                                <img src="images-small/foto-7047.jpg" alt="card3">
                             </div>
                         </div>
                         <div class="carousel-item" data-bs-interval="5000">
                             <div class="card" id="card-mob">
-                                <img src="images-small/Home2-2.jpg" alt="card5">
+                                <img src="images-small/foto-7458.jpg" alt="card5">
                             </div>
                         </div>
                     </div>
@@ -88,12 +124,12 @@
                     <div class="carousel-inner">
                         <div class="carousel-item active" data-bs-interval="5000">
                             <div class="card" id="card-mob">
-                                <img src="images-small/Home2-3.jpg" alt="card4">
+                                <img src="images-small/foto-1000.jpg" alt="card4">
                             </div>
                         </div>
                         <div class="carousel-item" data-bs-interval="5000">
                             <div class="card" id="card-mob">
-                                <img src="images-small/Home2-4.jpg" alt="card6">
+                                <img src="images-small/foto-1001.jpg" alt="card6">
                             </div>
                         </div>
                     </div>
@@ -105,12 +141,12 @@
                     <div class="carousel-inner">
                         <div class="carousel-item active" data-bs-interval="5000">
                             <div class="card" id="card">
-                                <img src="images-small/Home2-1.jpg" alt="card3">
+                                <img src="images-small/foto-7047.jpg" alt="card3">
                             </div>
                         </div>
                         <div class="carousel-item" data-bs-interval="5000">
                             <div class="card" id="card">
-                                <img src="images-small/Home2-2.jpg" alt="card5">
+                                <img src="images-small/foto-7458.jpg" alt="card5">
                             </div>
                         </div>
                     </div>
@@ -120,12 +156,12 @@
                     <div class="carousel-inner">
                         <div class="carousel-item active" data-bs-interval="5000">
                             <div class="card" id="card">
-                                <img src="images-small/Home2-3.jpg" alt="card4">
+                                <img src="images-small/foto-1000.jpg" alt="card4">
                             </div>
                         </div>
                         <div class="carousel-item" data-bs-interval="5000">
                             <div class="card" id="card">
-                                <img src="images-small/Home2-4.jpg" alt="card6">
+                                <img src="images-small/foto-1001.jpg" alt="card6">
                             </div>
                         </div>
                     </div>
@@ -147,7 +183,7 @@
                         Inmiddels doe ik dat fulltime en ben blij dat ik nu echt kan doen wat ik zelf leuk vind.</p>
 
                     <p>Tegenwoordig ben ik actief als privé kok en privé chef in Maastricht en omgeving. Ik heb al veel
-                        ervaring opgedaan als privé kok aan huis. Ook draai ik regelmatig events en catering opdrachten.
+                        ervaring opgedaan als privé kok aan huis. Ook verzorg ik regelmatig events en fine bites voor bedrijven en particulieren.
                     </p>
                 </div>
             </div>
@@ -173,17 +209,17 @@
                 <div class="card-body">
                     <h1 class="card-text">Werkproces
                     </h1>
-                    <p> Bent u van plan om een event te organiseren? Of wellicht een familiediner thuis? Wat voor
-                        aanvraag u ook heeft, het liefst kijk ik met u mee om een menu samen te stellen op basis van uw
+                    <p> Ben je van plan om een event te organiseren? Of wellicht een familiediner thuis? Wat voor
+                        aanvraag je ook hebt, het liefst kijk ik met je mee om een menu samen te stellen op basis van je
                         wensen.
                     </p>
-                    <p> Na uw aanvraag stel ik graag een persoonlijk menuvoorstel op, volledig
-                        passend aan uw wensen. Hierin kan qua gerechten uiteraard nog geschoven
+                    <p> Na je aanvraag stel ik graag een persoonlijk menuvoorstel op, volledig
+                        passend aan je wensen. Hierin kan qua gerechten uiteraard nog geschoven
                         worden in overleg.
                     </p>
-                    <p>Of het nou gaat om een heerlijk uitgebreide avond met meerdere gangen, precies afgesteld op uw
-                        wensen, ik bespreek graag met u de mogelijkheden en wensen voor uw event. En het spreekt voor zich dat u wordt
-                        ontzorgd, dus Huug Private Dining zorgt ervoor dat uw keuken na afloop weer netjes wordt
+                    <p>Of het nou gaat om een heerlijk uitgebreide avond met meerdere gangen, precies afgesteld op je
+                        wensen, ik bespreek graag met je de mogelijkheden en wensen voor je event. En het spreekt voor zich dat je wordt
+                        ontzorgd, dus Huug Private Dining zorgt ervoor dat je keuken na afloop weer netjes wordt
                         achtergelaten
                     </p>
                 </div>
@@ -214,7 +250,6 @@
         </div>
 
         <h2 class="text-light d-flex justify-content-center">REVIEWS</h2>
-
         <div class="d-flex row mb-5 d-none d-md-block" id="review">
             <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
                 <div class="carousel-inner">
@@ -241,7 +276,7 @@
                             <div class="col-md-4">
                                 <div class="card mx-4" id="card-review">
                                     <p class="text-light text-center mt-2 px-2">HUUG Private Dining heeft ons een
-                                        onvergetelijk dag meegegeven! Met Studentenvereniging Amphitryon hebben wij een
+                                        onvergetelijke dag meegegeven! Met Studentenvereniging Amphitryon hebben wij een
                                         klassieke Auto Rally georganiseerd en HUUG Private Dining kon hierin niet
                                         ontbreken. Op het moment dat een belangrijke horecagelegenheid ons cancelde,
                                         sprong Hugo direct bij. Hij wist in 1 dag te regelen, dat er een borrel werd
@@ -365,7 +400,7 @@
                         <div class="col-md-4">
                             <div class="card mx-4" id="card-review">
                                 <p class="text-light text-center mt-2 px-2">HUUG Private Dining heeft ons een
-                                    onvergetelijk dag meegegeven! Met Studentenvereniging Amphitryon hebben wij een
+                                    onvergetelijke dag meegegeven! Met Studentenvereniging Amphitryon hebben wij een
                                     klassieke Auto Rally georganiseerd en HUUG Private Dining kon hierin niet ontbreken.
                                     Op het moment dat een belangrijke horecagelegenheid ons cancelde, sprong Hugo direct
                                     bij. Hij wist in 1 dag te regelen, dat er een borrel werd verzorgd met mocktails en
@@ -462,6 +497,12 @@
                     <span class="visually-hidden">Next</span>
                 </button>
             </div>
+        </div>
+
+        <!-- TODO: vervang beide links door de echte Google-profiel-link van HUUG (reviews-link en review-schrijven-link) -->
+        <div class="d-flex flex-wrap justify-content-center gap-3 mb-5 px-3">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=HUUG+Private+Dining+Elsloo" class="btn btn-google" target="_blank" rel="noopener noreferrer">LEES ALLE REVIEWS OP GOOGLE</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=HUUG+Private+Dining+Elsloo" class="btn btn-google" target="_blank" rel="noopener noreferrer">SCHRIJF EEN REVIEW</a>
         </div>
 
     </div>
