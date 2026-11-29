@@ -24,6 +24,12 @@ if (document.fonts) document.fonts.ready.then(gelijkeReviewHoogte);
 
 // Carousels starten pas bij het load-event; de pagina's komen daarna via fetch binnen
 function startCarousels(selector) {
+  // Foto's van de nog verborgen dia's alvast laden en decoderen, zodat ze bij het schuiven
+  // (ook tijdens scrollen) direct klaar staan en er geen wit vlak verschijnt
+  document.querySelectorAll(selector + " .carousel-item img").forEach((img) => {
+    img.loading = "eager";
+    if (img.decode) img.decode().catch(() => {});
+  });
   document
     .querySelectorAll(selector + " .carousel")
     .forEach((c) => bootstrap.Carousel.getOrCreateInstance(c).cycle());
